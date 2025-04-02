@@ -15,7 +15,7 @@ logging.basicConfig(level=logging.INFO)
 
 phone_number_pattern = re.compile(r'(\+?\d{1,3}[-\s]?\d{3,4}[-\s]?\d{2,4}[-\s]?\d{2,4})')
 
-allowed_user_ids = [53518551]
+allowed_user_ids = [53518551]  # ID администраторов
 
 logger.add("log/log.log")
 
